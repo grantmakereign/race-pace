@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --road: #4a4a52;
+  --road-alt: #55555d;
+  --rumble: #d94848;
+  --rumble-alt: #f2f2f2;
+  --grass: #2d7a2d;
+  --grass-alt: #26692a;
+  --sky-top: #1a1a3e;
+  --sky-bottom: #f7a072;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
